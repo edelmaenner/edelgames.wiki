@@ -1,0 +1,1 @@
+This page will describe the development setup, process and coding styles. For a description on how the create a module, please referre to the page Create a module (TBD)
