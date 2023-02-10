@@ -5,7 +5,8 @@ Welcome to the edelgames wiki!
 We wanted to create a selfmade, selfhosted and open source possibility to play simple multiplayer party games together online. No searching for a fitting website, no external registration or bugs to endure. All you need is one member of [https://edelmaenner.net](https://edelmaenner.net), a german Minecraft community, and all the games can be played together! And if something is missing or does not work as intended, we can fix it ourselves or everyone can create a pull request!
 
 Read the following pages to learn about the structure, concepts and methodologies of this project, going into more depth with every page. Thank you for participating!
-- The Project Structure and development process (TBD)
-- The Framework system (TBD)
-- The Module system (TBD)
-- Create a module
+- The project structure (TBD)
+- The development process (TBD)
+- The framework system (TBD)
+- The module system (TBD)
+- Create a module (TBD)
