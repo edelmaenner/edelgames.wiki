@@ -1,4 +1,4 @@
-This page will describe the overall structure of the project files and folders. If you want to learn how to setup the project for your own development (docker, typescript, eslint, etc.), please read this page: The development process (TBD)
+This page will describe the overall structure of the project files and folders. If you want to learn how to setup the project for your own development (docker, typescript, eslint, etc.), please read this page: [The development process](https://github.com/edelmaenner/edelgames/wiki/The-development-process)
 
 We start our Journey inside the small `app` directory. There are three subdirectories located, that each are a separate npm package that provided pa part of the whole functionality. 
 
